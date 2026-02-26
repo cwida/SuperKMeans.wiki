@@ -2,10 +2,10 @@
 
 SuperKMeans is a super-fast library for clustering high-dimensional vector embeddings. The main use case is to create partition-based indexes in large vector collections (e.g., IVF). 
 
-The core library is developed in C++, with Python bindings for ease of use. We offer two clustering options: 
+We offer two clustering options: 
 
-- Vanilla Super K-Means
-- Hierarchical Super K-Means: Extremely fast for large collections (+1M embeddings)
+- Vanilla Super K-Means: Classical Lloyd's k-means, accelerated by [PDX](https://github.com/cwida/PDX) pruning.
+- Hierarchical Super K-Means: Extremely fast for large collections (+1M embeddings) with minimal quality loss.
 
 ## Use Super K-Means if:
 
@@ -14,7 +14,8 @@ The core library is developed in C++, with Python bindings for ease of use. We o
 
 ## How to Install
 
-Check [./INSTALL.md](https://github.com/lkuffo/SuperKMeans/wiki/INSTALL.md).
+Check [INSTALL.md](https://github.com/lkuffo/SuperKMeans/wiki/INSTALL.md).
 
 ## Documentation
-Coming soon.
+- [C++](https://github.com/lkuffo/SuperKMeans/wiki/Documentation)
+- [Python](https://github.com/lkuffo/SuperKMeans/wiki/Documentation-(Python))
