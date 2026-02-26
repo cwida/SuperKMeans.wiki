@@ -64,7 +64,7 @@ int main(int argc, char* argv[]) {
 
 # Parameters
 
-We provide a plethora of parameters for the customization of your clustering.
+We provide a plethora of parameters for the customization of your clustering via a `config` object. 
 
 ## Vanilla Super K-Means
 
