@@ -1,3 +1,6 @@
+Implemented in [superkmeans.h](https://github.com/cwida/SuperKMeans/blob/main/include/superkmeans/superkmeans.h)
+
+
 > ##  _struct_ `SuperKMeansConfig`
 
 Class for the clustering parameters. Can be passed to the constructor of the `SuperKMeans` object.
