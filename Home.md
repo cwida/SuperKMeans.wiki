@@ -24,4 +24,4 @@ Check [INSTALL.md](https://github.com/lkuffo/SuperKMeans/wiki/INSTALL.md).
 
 ## Documentation (C++ API)
 - [Vanilla SuperKMeans](https://github.com/cwida/SuperKMeans/wiki/SuperKMeans-(API))
-- [Hierarchical SuperKMeans](https://github.com/cwida/SuperKMeans/wiki/HierarchicalSuperKMeans-(API))
+- [Hierarchical SuperKMeans](https://github.com/cwida/SuperKMeans/wiki/Hierarchical-SuperKMeans-(API))
