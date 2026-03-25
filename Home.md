@@ -11,7 +11,7 @@ We offer two clustering options:
 - **Hierarchical Super K-Means**: Extremely fast for large collections (+1M embeddings) with minimal quality loss.
   - [Usage example in C++](https://github.com/cwida/SuperKMeans/wiki/Documentation#hierarchical-super-k-means)
   - [Usage example in Python](https://github.com/cwida/SuperKMeans/wiki/Documentation-(Python))
-  - [API Documentation](https://github.com/cwida/SuperKMeans/wiki/HierarchicalSuperKMeans-(API))
+  - [API Documentation](https://github.com/cwida/SuperKMeans/wiki/Hierarchical-SuperKMeans-(API))
 
 ## Use Super K-Means if:
 
