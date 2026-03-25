@@ -1,11 +1,12 @@
 [Home](https://github.com/lkuffo/SuperKMeans/wiki)
 
-## Documentation
-[Usage in C++](https://github.com/lkuffo/SuperKMeans/wiki/Documentation)   
-
-[C++ API](https://github.com/lkuffo/SuperKMeans/wiki/API)     
+## Quickstart
+[Usage in C++](https://github.com/lkuffo/SuperKMeans/wiki/Documentation)      
 
 [Usage in Python](https://github.com/lkuffo/SuperKMeans/wiki/Documentation-(Python))
+
+## C++ API  
+[SuperKMeans](https://github.com/cwida/SuperKMeans/wiki/SuperKMeans-(C---API))  
 
 ## Comparisons
 (coming soon)
