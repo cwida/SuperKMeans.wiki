@@ -1,4 +1,5 @@
 Implemented in [hierarchical_superkmeans.h](https://github.com/cwida/SuperKMeans/blob/main/include/superkmeans/hierarchical_superkmeans.h)
+
 > ##  _struct_ `HierarchicalSuperKMeansConfig`
 
 Class for the clustering parameters. Can be passed to the constructor of the `HierarchicalSuperKMeans` object.
