@@ -2,38 +2,39 @@
 
 Class for the clustering parameters. Can be passed to the constructor of the `SuperKMeans` object.
 
-> #### _uint32_t_ `iters = 10`
+ _uint32_t_ `iters = 10`    
   Number of clustering iterations
 
-> #### _float_ `sampling_fraction = 0.3`
+ _float_ `sampling_fraction = 0.3`   
   Fraction of points to sample. The default is 1.0 in HierarchicalSuperKMeans.
 
-> #### _uint32_t_ `max_points_per_cluster = 256` 
+ _uint32_t_ `max_points_per_cluster = 256`    
   Maximum number of points per cluster to sample (FAISS style).    
-  We [choose](https://github.com/cwida/SuperKMeans/blob/49c96d43356e7f884dba591219e406f08e5a5ccd/include/superkmeans/superkmeans.h#L1268) the min(n_points * sampling_fraction, max_points_per_cluster * n_clusters), unless `sampling_fraction = 1.0`.
+  We [choose](https://github.com/cwida/SuperKMeans/blob/49c96d43356e7f884dba591219e406f08e5a5ccd/include/superkmeans/superkmeans.h#L1268) the `min(n_points * sampling_fraction, max_points_per_cluster * n_clusters)`.    
+  Ignored if `sampling_fraction = 1.0`.
 
-> #### _uint32_t_ `seed = 42`
+ _uint32_t_ `seed = 42`    
   Random seed for reproducibility
 
-> #### _uint32_t_ `n_threads = 0`
+ _uint32_t_ `n_threads = 0`   
   Number of CPU threads to use (0 = max available)
 
-> #### _bool_ `early_termination = true` 
+ _bool_ `early_termination = true`    
   Whether to activate [early termination](https://github.com/cwida/SuperKMeans/blob/49c96d43356e7f884dba591219e406f08e5a5ccd/include/superkmeans/superkmeans.h#L1299) by centroids movement and WCSS improvement.
 
-> #### _float_ `tol = 1e-4f` 
+ _float_ `tol = 1e-4f`    
   Tolerance for WCSS improvement rate and centroids shift before stopping
 
-> #### _bool_ `angular = false`
+ _bool_ `angular = false`   
   Whether to normalize centroids after each iteration (useful for inner product clustering)
 
-> #### _bool_ `data_already_rotated = false`
+ _bool_ `data_already_rotated = false`   
   Whether the provided data already went through a random orthogonal rotation.
 
-> #### _bool_ `use_blas_only = false`
+ _bool_ `use_blas_only = false`   
   Disables pruning. Performance is then equivalent to FAISS' clustering.
 
-> #### _bool_ `verbose = false`
+ _bool_ `verbose = false`   
 
 <br>
 
