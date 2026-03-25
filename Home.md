@@ -4,11 +4,11 @@ SuperKMeans is a super-fast library for clustering high-dimensional vector embed
 
 We offer two clustering options: 
 
-- **Vanilla Super K-Means**: Classical Lloyd's k-means, accelerated with dimensions pruning.
+- **Vanilla Super K-Means**: Classical Lloyd's k-means accelerated with dimensions pruning.
   - [Usage example in C++](https://github.com/cwida/SuperKMeans/wiki/Documentation)
   - [Usage example in Python](https://github.com/cwida/SuperKMeans/wiki/Documentation-(Python))
   - [API Documentation](https://github.com/cwida/SuperKMeans/wiki/SuperKMeans-(API))
-- **Hierarchical Super K-Means**: Extremely fast for large collections (+1M embeddings) with minimal quality loss.
+- **Hierarchical Super K-Means**: Hierarchical k-means accelerated with dimensions pruning. Extremely fast for large collections (+1M embeddings) with minimal quality loss.
   - [Usage example in C++](https://github.com/cwida/SuperKMeans/wiki/Documentation#hierarchical-super-k-means)
   - [Usage example in Python](https://github.com/cwida/SuperKMeans/wiki/Documentation-(Python))
   - [API Documentation](https://github.com/cwida/SuperKMeans/wiki/Hierarchical-SuperKMeans-(API))
