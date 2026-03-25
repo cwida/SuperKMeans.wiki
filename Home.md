@@ -4,7 +4,7 @@ SuperKMeans is a super-fast library for clustering high-dimensional vector embed
 
 We offer two clustering options: 
 
-- **Vanilla Super K-Means**: Classical Lloyd's k-means, accelerated by [PDX](https://github.com/cwida/PDX) pruning.
+- **Vanilla Super K-Means**: Classical Lloyd's k-means, accelerated with dimensions pruning.
   - [Usage example in C++](https://github.com/cwida/SuperKMeans/wiki/Documentation)
   - [Usage example in Python](https://github.com/cwida/SuperKMeans/wiki/Documentation-(Python))
   - [API Documentation](https://github.com/cwida/SuperKMeans/wiki/SuperKMeans-(API))
