@@ -27,7 +27,7 @@ int main(int argc, char* argv[]) {
     
     // Get assignments
     std::cout << "Getting final assignments..." << std::endl;
-    std::vector<uint32_t> assignments = kmeans.FastAssign(data.data(), centroids.data(), n, k);
+    std::vector<uint32_t> assignments = kmeans.AssignTrainingPoints(data.data(), centroids.data(), n, k);
 }
 ```
 
@@ -58,7 +58,7 @@ int main(int argc, char* argv[]) {
     
     // Get assignments
     std::cout << "Getting final assignments..." << std::endl;
-    std::vector<uint32_t> assignments = kmeans.FastAssign(data.data(), centroids.data(), n, k);
+    std::vector<uint32_t> assignments = kmeans.AssignTrainingPoints(data.data(), centroids.data(), n, k);
 }
 ```
 
