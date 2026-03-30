@@ -82,12 +82,12 @@ Assign(const float * vectors, const float * centroids, const size_t n_vectors, c
 
 
 ```c++ 
-FastAssign(const float * vectors, const float * centroids, const size_t n_vectors, const size_t n_centroids)
+AssignTrainingPoints(const float * vectors, const float * centroids, const size_t n_vectors, const size_t n_centroids)
 ```
 
   Fast assignment using GEMM+PRUNING with trained state.    
   Assumes that the vectors sent here are the same as those used in .Train().     
-  Leverages the assignments from the training for a faster.  
+  Leverages the assignments from the training for a faster assignment.  
   **Parameters**:    
     • `vectors`: Pointer to vectors to assign. Size: n_vectors * dimensionality    
     • `centroids`: Pointer to centroids. Size: n_centroids * dimensionality     
