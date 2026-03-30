@@ -41,7 +41,7 @@ def main():
     centroids = kmeans.train(data)
     
     print("Assigning points to clusters...")
-    assignments = kmeans.assign(data, centroids)
+    assignments = kmeans.assign_training_points(data, centroids)
 
     print("Done!")
 
