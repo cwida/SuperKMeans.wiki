@@ -22,24 +22,8 @@ Class for the clustering parameters. Can be passed to the constructor of the `Su
 &emsp;_uint32_t_ `n_threads = 0`   
 &emsp;&emsp;Number of CPU threads to use (0 = max available)
 
-&emsp;_bool_ `early_termination = true`    
-&emsp;&emsp;Whether to activate [early termination](https://github.com/cwida/SuperKMeans/blob/49c96d43356e7f884dba591219e406f08e5a5ccd/include/superkmeans/superkmeans.h#L1299) by centroids movement and WCSS improvement.
-
 &emsp;_float_ `tol = 1e-4f`    
 &emsp;&emsp;Tolerance for WCSS improvement rate and centroids shift before stopping
-
-&emsp;_float_ `recall_tol = 0.005f`   
-&emsp;&emsp;Recall-based early termination: training stops when the recall of the queries passed to `Train()` has not improved by more than `recall_tol` in 2 consecutive iterations.    
-&emsp;&emsp;Only supported by the `f32` SuperKMeans.
-
-&emsp;_bool_ `sample_queries = false`   
-&emsp;&emsp;Whether to sample the `n_queries` queries for recall-based early termination from the data, instead of passing them to `Train()`.
-
-&emsp;_size_t_ `objective_k = 100`   
-&emsp;&emsp;Number of nearest neighbors per query used to compute the recall.
-
-&emsp;_float_ `ann_explore_fraction = 0.01f`   
-&emsp;&emsp;Fraction of centroids explored per query (as in an IVF index) when computing the recall.
 
 &emsp;_bool_ `angular = false`   
 &emsp;&emsp;Whether to normalize centroids after each iteration (useful for inner product clustering)
@@ -114,8 +98,6 @@ Train(const float * data, const size_t n_points, const float * queries = nullptr
 &emsp;&emsp;**Parameters**:    
 &emsp;&emsp;&emsp;&emsp;• `data`: Pointer to training vectors. Size: n_points * dimensionality     
 &emsp;&emsp;&emsp;&emsp;• `n_points`: Number of training vectors   
-&emsp;&emsp;&emsp;&emsp;• `queries` (optional): Pointer to query vectors for recall-based early termination (see `recall_tol`). Size: n_queries * dimensionality    
-&emsp;&emsp;&emsp;&emsp;• `n_queries` (optional): Number of queries. With `sample_queries = true`, `queries` can be `nullptr` and `n_queries` are sampled from the data    
 &emsp;&emsp;**Returns**:    
 &emsp;&emsp;&emsp;&emsp;• `std::vector<float> centroids`: Trained centroids. Size: n_clusters * dimensionality        
 
@@ -127,8 +109,7 @@ TrainInPlace(float * data, const size_t n_points, const float * queries = nullpt
 &emsp;&emsp;After the call, `data` holds the rotated vectors and the returned centroids are in the same rotated domain (`unrotate_centroids` is forced to `false`).    
 &emsp;&emsp;Requires `sampling_fraction = 1.0`; a smaller value is overridden with a warning.   
 &emsp;&emsp;**Parameters**:    
-&emsp;&emsp;&emsp;&emsp;• `data`: Pointer to training vectors. Overwritten with the rotated vectors. Size: n_points * dimensionality     
-&emsp;&emsp;&emsp;&emsp;• `n_points`, `queries`, `n_queries`: As in `Train()`    
+&emsp;&emsp;&emsp;&emsp;• `data`: Pointer to training vectors. Overwritten with the rotated vectors. Size: n_points * dimensionality       
 &emsp;&emsp;**Returns**:    
 &emsp;&emsp;&emsp;&emsp;• `std::vector<float> centroids`: Trained centroids, in the rotated domain. Size: n_clusters * dimensionality        
 

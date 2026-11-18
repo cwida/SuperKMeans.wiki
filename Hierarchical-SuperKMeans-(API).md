@@ -29,9 +29,6 @@ Class for the clustering parameters. Can be passed to the constructor of the `Hi
 &emsp;_uint32_t_ `n_threads = 0`   
 &emsp;&emsp;Number of CPU threads to use (0 = max available)
 
-&emsp;_bool_ `early_termination = true`    
-&emsp;&emsp;Whether to activate [early termination](https://github.com/cwida/SuperKMeans/blob/49c96d43356e7f884dba591219e406f08e5a5ccd/include/superkmeans/superkmeans.h#L1299) by centroids movement and WCSS improvement.
-
 &emsp;_float_ `tol = 1e-4f`    
 &emsp;&emsp;Tolerance for WCSS improvement rate and centroids shift before stopping
 

@@ -23,7 +23,6 @@ Class for the clustering parameters. Can be passed to the constructor of the `Su
 &emsp;&emsp;Fraction of points to sample.
 
 `SuperEMeansConfig` inherits from `SuperKMeansConfig`, so all its other fields (`seed`, `n_threads`, `pruning`, `angular`, `unrotate_centroids`, the quantization fields, `executor`, `allocator`, …) also apply; see [SuperKMeans (API)](https://github.com/cwida/SuperKMeans/wiki/SuperKMeans-(API)).    
-The early termination fields (`early_termination`, `tol`, `recall_tol`, `sample_queries`, `objective_k`, `ann_explore_fraction`) are ignored: training always runs all the epochs.
 
 <br>
 

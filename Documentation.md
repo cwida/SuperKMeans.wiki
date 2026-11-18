@@ -143,7 +143,6 @@ config.iters = 10;                   // Number of iterations in the core loop (d
 config.sampling_fraction = 0.3f;     // Fraction of points to sample (default=0.3)
 config.n_threads = 32;               // Number of threads to use (default=0, uses max available)
 config.seed = 42;                    // Random seed for reproducibility
-config.early_termination = true;     // Whether to enable early termination mechanisms (default=true)
 config.tol = 1e-4f;                  // Tolerance for WCSS improvement rate and centroids shift before stopping (default=1e-4)
 config.verbose = false;              // Prints debug logs
 config.data_already_rotated = false; // If true, assumes input data is already rotated (default=false)
@@ -186,7 +185,7 @@ auto kmeans = skmeans::SuperKMeansSQ8(k, d, config);
 ```cpp
 skmeans::SuperEMeansConfig config;
 
-// Same parameters as vanilla k-means (except the early termination ones), plus:
+// Same parameters as vanilla k-means, plus:
 config.iters = 2;           // Number of epochs, i.e., passes over the data (default=2)
 config.batch_size = 0;      // Points per mini-batch (default=0, chosen from n, k and the epochs)
 config.initial_step = 0.0f; // EMA step of the first mini-batch, in [0, 1] (default=0, chosen automatically)

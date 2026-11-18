@@ -64,7 +64,6 @@ kmeans = SuperKMeans(
 
     n_threads = 32, # Number of threads to use (default=0, uses max available)
     seed = 42, # Random seed for reproducibility
-    early_termination = True, # Whether to enable early termination mechanisms (default=True)
     tol = 1e-4, # Tolerance for WCSS improvement rate and centroids shift before stopping (default=1e-4) 
     verbose = False, # Prints debug logs
     pruning = True, # If False, disables SuperKMeans PRUNING phase (default=True)
